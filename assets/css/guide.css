@@ -249,3 +249,25 @@ body.page-guide { --max: 1600px; }
 @media (min-width: 1100px) { .guide .to-sections { display: none; } }
 /* Section links land below the sticky site header instead of under it. */
 .guide [id], #movie { scroll-margin-top: 84px; }
+
+/* Placeholders (Android guide v1, draft): where a screenshot, the Play opt-in
+   link or its QR code will go once they exist. Dashed and labelled so nobody
+   mistakes one for the real thing; navy ink on the pastel washes, per the
+   brand rule. Each one sits next to a <!-- TODO --> comment in the page. */
+.guide .shot-todo {
+  width: 230px; max-width: 100%; aspect-ratio: 230 / 440; box-sizing: border-box;
+  display: grid; place-items: center; padding: 18px; text-align: center;
+  background: var(--blue-faint); border: 2px dashed var(--ink-soft); border-radius: 34px;
+  color: var(--ink); font-size: 0.9rem; font-weight: 600; line-height: 1.35;
+}
+.guide .shot-todo.watch { width: 190px; aspect-ratio: 1; border-radius: 50%; background: var(--pink-faint); }
+.guide .qr-todo {
+  width: 148px; height: 148px; max-width: 100%; box-sizing: border-box;
+  display: grid; place-items: center; text-align: center; padding: 12px;
+  background: var(--blue-faint); border: 2px dashed var(--ink-soft); border-radius: 10px;
+  color: var(--ink); font-size: 0.85rem; font-weight: 700;
+}
+.guide .soon {
+  background: var(--pink-faint); border: 2px dashed var(--pink); border-radius: 10px;
+  padding: 10px 12px; margin: 4px 0 8px;
+}
