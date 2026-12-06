@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Getting started on Android and a Galaxy Watch — IP2X Guides</title>
+<meta name="description" content="From the Google Play test link to your first recorded workout, on an Android phone and a Galaxy Watch. Do the setup once and you're ready to train.">
+<meta name="theme-color" content="#050a30">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Manrope:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,300..500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/styles.css">
+<link rel="stylesheet" href="../../assets/css/guide.css">
+</head>
+<body class="page-guide">
+
+<!-- The Android sibling of /guides/apple/ (same structure, classes and voice).
+     Every step and every quoted button or line is taken from the app's own code
+     (ipx2-mobile-app: src/collection/ui/Onboarding.tsx, src/wearable/setupCheck.ts,
+     src/wearable/ui/SetupCheckModal.tsx, src/plan/ui/StartSheet.tsx,
+     src/collection/ui/YouScreen.tsx, wearable/wearos-watch-app). Screenshots
+     and the Play opt-in link are placeholders until the first Play test build
+     reaches testers: search this file for "TODO". -->
+
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="../../" class="brand"><span class="dot"></span><span>IP2X</span></a>
+    <div class="nav-links">
+      <a href="../../#for-you">For You</a>
+      <a href="../../healthcare/">For Health Care Providers</a>
+      <a href="../../insurers/">For Insurers</a>
+      <a href="../../employers/">For Employers</a>
+      <a href="../../about/">About Us</a>
+      <a href="../../faq/">FAQ</a>
+      <a href="../../research/">Research</a>
+      <a href="https://my.ip2x.co.uk/" class="btn btn-ghost login">Log in</a>
+      <a href="mailto:hello@ip2x.com" class="btn btn-primary cta">Talk to us <span class="arrow">&rarr;</span></a>
+    </div>
+  </div>
+</nav>
+
+<section class="inner-hero legal-hero">
+  <div class="container">
+    <div class="stagger" style="max-width: 880px">
+      <div class="hero-tag">
+        <span class="pulse"></span>
+        <span>Guides &middot; Android + Galaxy Watch</span>
+      </div>
+      <h1>Getting started with IP2X</h1>
+      <p class="lede">About fifteen minutes from the Google Play test link to your first recorded workout. Do the setup once and you're ready to train.</p>
+      <p class="legal-crumb"><a href="../">&larr; All guides</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <!-- The guide body. Its look lives in assets/css/guide.css (scoped under
+         .guide). No reveal-on-scroll: the page is far taller than the viewport
+         and must render without JS. -->
+    <div class="guide">
+<div class="wrap g-layout">
+<aside class="g-side" id="sections">
+  <nav class="toc" aria-label="Sections">
+    <div class="toc-group"><span>Get set up</span>
+      <a href="#need">1 · What you need</a>
+      <a href="#join">2 · Join the test</a>
+      <a href="#onboard">3 · First launch</a>
+      <a href="#check">4 · Check my setup</a>
+    </div>
+    <div class="toc-group"><span>Train</span>
+      <a href="#train">Train &amp; count reps</a>
+      <a href="#phone">The phone question</a>
+    </div>
+    <div class="toc-group"><span>On the website</span>
+      <a href="#website">Log in</a>
+      <a href="#routines">Routines</a>
+      <a href="#live">Run a session from it</a>
+    </div>
+    <div class="toc-group"><span>Keep it working</span>
+      <a href="#updates">Keep IP2X up to date</a>
+      <a href="#account">Recovery code &amp; data</a>
+      <a href="#help">If something's off</a>
+    </div>
+  </nav>
+</aside>
+<div class="g-main">
+<header>
+  <p class="small muted guide-version">Guide v1 (draft) · 6 December 2026 · for the first IP2X test build on Google Play</p>
+</header>
+
+<!-- ============ WHAT YOU NEED ============ -->
+<section id="need">
+  <header>
+    <div class="g-eyebrow">Step 1 · Before you start</div>
+    <h2>What you need</h2>
+  </header>
+  <div class="needs">
+    <div class="need">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect x="9" y="2" width="16" height="30" rx="4" fill="#bfe4f9" stroke="#050a30" stroke-width="2"/><circle cx="17" cy="6.5" r="1.3" fill="#050a30"/></svg>
+      <h3>An Android phone</h3>
+      <p>The IP2X app runs here. It starts every workout and uploads your data. We test on a Google Pixel 7.</p>
+    </div>
+    <div class="need">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect x="12" y="1" width="10" height="7" rx="2" fill="#ffd1ea" stroke="#050a30" stroke-width="2"/><rect x="12" y="26" width="10" height="7" rx="2" fill="#ffd1ea" stroke="#050a30" stroke-width="2"/><circle cx="17" cy="17" r="10" fill="#fff" stroke="#050a30" stroke-width="2"/><path d="M12 17h3l1.5-3 2 6 1.5-3h2" fill="none" stroke="#050a30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>A Samsung Galaxy Watch, connected to it</h3>
+      <p>A Galaxy Watch running Wear OS, set up with the phone in the <strong>Galaxy Wearable</strong> app. It records your heart rate and wrist motion, and buzzes if your heart rate goes over your limit.</p>
+    </div>
+    <div class="need">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect x="3" y="3" width="28" height="28" rx="7" fill="#bfe4f9" stroke="#050a30" stroke-width="2"/><path d="M12 9l12 8-12 8z" fill="#fff" stroke="#050a30" stroke-width="2" stroke-linejoin="round"/></svg>
+      <h3>The Google account you gave us</h3>
+      <p>We add that account to the IP2X test on Google Play. Sign in to Play on your phone and your watch with that same account.</p>
+    </div>
+    <div class="need">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 29s-12-7-12-15a6.5 6.5 0 0 1 12-3.5A6.5 6.5 0 0 1 29 14c0 8-12 15-12 15z" fill="#ffd1ea" stroke="#050a30" stroke-width="2" stroke-linejoin="round"/></svg>
+      <h3>Health Connect</h3>
+      <p>Android's own store for health data. Recent phones have it built in. If yours needs it installed or updated, the <a href="#check">setup check</a> tells you.</p>
+    </div>
+  </div>
+  <div class="note">
+    <b>We don't need your real name.</b>
+    <span>Google Play needs your Google account to let you into the test. The app itself asks only for a name to label your data. It can be any name you like, as long as you remember it.</span>
+  </div>
+  <div class="note">
+    <b>Using an iPhone or an Apple Watch?</b>
+    <span>That version has its own guide: <a href="../apple/">Getting started on iPhone and Apple Watch</a>.</span>
+  </div>
+</section>
+
+<!-- ============ JOIN THE TEST ============ -->
+<section id="join">
+  <header>
+    <div class="g-eyebrow">Step 2</div>
+    <h2>Join the test on Google Play and install</h2>
+  </header>
+  <div class="figure-row">
+    <ol class="g-steps">
+      <li><div><h3>Open the test link on your phone</h3><p>Open the IP2X test link below on your Android phone, signed in to Google with <strong>the Google account you gave us</strong>. If the link says you can't join, you're probably signed in with a different account: switch accounts and open it again.</p></div></li>
+      <li><div><h3>Tap <em>Become a tester</em></h3><p>The page asks you to join the IP2X test. Tap <strong>Become a tester</strong>. It can take a few minutes before Play lets you install.</p></div></li>
+      <li><div><h3>Install IP2X from Google Play</h3><p>Follow the link on that page to Google Play and tap <strong>Install</strong>. While the test is new, Play may list the app as <strong>uk.co.ip2x.app (unreviewed)</strong> instead of IP2X. That's expected for a test build; it's the right app.</p></div></li>
+      <li><div><h3>Install IP2X on your watch</h3><p>On the Galaxy Watch, open the <strong>Play Store</strong>, find <strong>IP2X</strong> and install it. The watch needs the same Google account as the phone. You can do this now, or when the app reaches <a href="#onboard">Let's set up your watch</a>.</p></div></li>
+    </ol>
+    <figure>
+      <!-- TODO: screenshot (Google Play test opt-in page with "Become a tester") -->
+      <div class="shot-todo" role="img" aria-label="Screenshot to come: the Google Play test page with the Become a tester button"><span>Screenshot: the Google Play test page, with <b>Become a tester</b></span></div>
+      <figcaption>Screenshot coming soon.</figcaption>
+    </figure>
+  </div>
+  <div class="join-qr">
+    <!-- TODO: QR -->
+    <div class="qr-todo" role="img" aria-label="QR code coming soon">QR code<br>coming soon</div>
+    <div>
+      <h3>The IP2X test link</h3>
+      <!-- TODO: Play opt-in link -->
+      <p class="soon"><b>Link coming soon.</b> We'll send it to you, and it will appear here too.</p>
+      <p>Reading this on a computer? When the code is here, point your phone's camera at it and tap the link.</p>
+    </div>
+  </div>
+  <div class="note">
+    <b>Updates come through Google Play too.</b>
+    <span>When we release a new build, Google Play updates IP2X like any other app. See <a href="#updates">Keep IP2X up to date</a>.</span>
+  </div>
+</section>
+
+<!-- ============ FIRST LAUNCH ============ -->
+<section id="onboard">
+  <header>
+    <div class="g-eyebrow">Step 3</div>
+    <h2>First launch</h2>
+  </header>
+
+  <div class="must" id="permissions">
+  <div class="mustcard perm">
+    <h3 class="musth"><span class="num">!</span><!-- one flex item, so the heading wraps as text at phone width --><span>Allow every permission, on the phone <em>and</em> the watch</span></h3>
+    <p>Without these, a session looks fine on screen but <strong>records nothing</strong>. Setup asks for them in this order:</p>
+    <div class="perms">
+      <div><b>📱 Phone · Health Connect</b>After you've typed your name, on <em>Let's gather your health data</em>. Health Connect lists the data IP2X wants to read. Turn everything on, then tap Allow.</div>
+      <div><b>⌚ Watch · IP2X on the watch</b>When you open IP2X on the watch during <em>Let's set up your watch</em>. Allow what it asks: physical activity, notifications and heart rate.</div>
+    </div>
+    <ol>
+      <li><strong>Say yes to every question.</strong> If Health Connect asks a second time, about reading data in the background, allow that too.</li>
+      <li><strong>Said no by mistake?</strong> The setup check finds it and shows the fix. On the phone, an <strong>Allow health access</strong> button does it for you. See <a href="#check">Check my setup</a>.</li>
+    </ol>
+    <p class="why">The phone can't see what you allowed on the watch until the watch records something, so <a href="#check">Check my setup</a> is how you find out. Aim for <strong>Ready to record</strong>.</p>
+  </div>
+  </div>
+
+  <div class="figure-row">
+    <ol class="g-steps">
+      <li><div><h3>Tell us your name</h3><p>The first screen says <strong>Welcome to IP2X</strong> and asks <strong>What's your name?</strong> Your name is how we label your data, and nothing else. It doesn't have to be your real name: pick any name you'll remember. As you type, the app checks it: <em>✓ That name is free.</em></p><p class="small muted"><strong>Your name is tied to this phone.</strong> Once it's set, the app won't let you change it, so your history stays yours. If the app says <em>That name is already in use</em>, enter your <a href="#account">recovery code</a> and tap <strong>Use my recovery code</strong>.</p></div></li>
+      <li><div><h3>Tap <em>Let's get set up</em>, then save your recovery code</h3><p>The screen tells you what happens next: <em>we bring in your recent health data, we ask a few questions about you, we set up your watch.</em> A new name then gets a <strong>Save your recovery code</strong> screen. Tap <strong>Save this code</strong>, keep it somewhere safe, then tap <strong>I've saved it</strong>.</p></div></li>
+      <li><div><h3>Allow Health access</h3><p><strong>Let's gather your health data</strong> explains that IP2X brings in your last 60 days of health data, which takes a minute or two. Tap <strong>Allow Health access</strong>. Health Connect opens and lists what IP2X would like to read: turn everything on and tap <strong>Allow</strong>. IP2X also reads your height and weight, so those answers can be filled in for you.</p><p class="small muted">Keep IP2X open while your data loads. A thin bar at the top of the next screens shows how far it has got.</p></div></li>
+      <li><div><h3 id="answers">Answer a few questions about you</h3><p>One question per screen: when you were born, your sex at birth, your height, your weight, which wrist wears the watch, your dominant hand, how often you train, and whether you take medication that affects your heart rate. They help us read your heart rate fairly and map your watch's movement. Tap <strong>I agree, continue</strong>.</p><p>Scroll each wheel to your answer and tap <strong>Next</strong>; on the last one, tap <strong>Save</strong>. Every question needs an answer, and <em>Prefer not to say</em> counts as one. Check any answer that's already filled in. Your age sets your heart-rate limit unless you've set one yourself under <strong>You → Heart-rate limit</strong>.</p><p class="small muted">If you finish before your data has loaded, the app shows <strong>Finishing up</strong> for a moment. After a couple of minutes you can tap <strong>Continue, we'll finish in the background</strong>.</p></div></li>
+      <li><div><h3>Set up your watch</h3><p><strong>Let's set up your watch</strong> says: <em>Open IP2X on the watch and allow what it asks: physical activity, notifications and heart rate. Then come back here and run the setup check.</em> No IP2X on the watch? Install it from the <strong>Play Store</strong> on the watch first. Then, with the watch on your wrist, tap <strong>Run the setup check</strong> on the phone. <a href="#check">What the check tests</a>.</p></div></li>
+      <li><div><h3>Fix anything the check flags</h3><p>Setup finishes only when nothing needs fixing. If a row fails, the app shows <strong>Let's fix this before you finish</strong>, with what to do for each one. Do it, then tap <strong>Run the setup check again</strong>. A permission can't be skipped. If only the connection failed, you can tap <strong>Continue anyway</strong>.</p><p class="small muted">If IP2X closes before setup is finished, it opens again on <strong>Welcome back</strong>: <em>IP2X closed before setup finished. Run the setup check to confirm everything is on.</em> Tap <strong>Run the setup check again</strong>.</p></div></li>
+    </ol>
+    <figure>
+      <!-- TODO: screenshot (Android: Let's set up your watch, "On the watch" card) -->
+      <div class="shot-todo" role="img" aria-label="Screenshot to come: the Let's set up your watch screen on Android"><span>Screenshot: <b>Let's set up your watch</b>, with the <em>On the watch</em> card</span></div>
+      <figcaption>Screenshot coming soon.</figcaption>
+    </figure>
+  </div>
+
+  <div class="note">
+    <b>Change or delete your answers any time.</b>
+    <span>Open the <strong>You</strong> tab and find <strong>Your answers</strong>. <strong>Edit</strong> walks you through the same screens with your current answers filled in. <strong>Delete</strong> asks you to tap twice, then removes your answers from the phone and from our server, and the app asks the questions again next time you open it.</span>
+  </div>
+  <div class="note">
+    <b>The app has three tabs.</b>
+    <span><strong>Train</strong> is home: start sessions and routines here. <strong>Activity</strong> shows your sessions and health data. <strong>You</strong> holds your name and recovery code, your answers, the watch settings and <strong>Check my setup</strong>, Health access, your heart-rate limit, and <strong>Report a problem</strong>. <strong>You → Guide</strong> opens a short in-app guide, with a <strong>Practice</strong> session that is never counted.</span>
+  </div>
+</section>
+
+<!-- ============ SETUP CHECK ============ -->
+<section id="check">
+  <header>
+    <div class="g-eyebrow">Step 4</div>
+    <h2>Check my setup</h2>
+  </header>
+  <p><strong>Check my setup</strong> runs during setup, and setup only finishes once no row needs fixing. Afterwards it's in <strong>You</strong> under <strong>Watch</strong>. It takes about half a minute, sometimes up to a minute: it tests the phone's upload and Health Connect, then runs a short session on the watch. <strong>Wear the watch while it runs.</strong></p>
+
+  <div class="figure-row">
+    <div style="display:grid; gap:14px">
+      <h3>What the marks mean</h3>
+      <div class="marks">
+        <span class="mark-chip"><span class="mk pass">✓</span>Working</span>
+        <span class="mark-chip"><span class="mk warn">?</span>Couldn't confirm from here</span>
+        <span class="mark-chip"><span class="mk fail">✕</span>Needs fixing</span>
+      </div>
+      <p class="small muted">A <strong>?</strong> is not a failure. It means the check couldn't prove that part yet, for example when no health data has arrived on a brand-new install. Rows that don't apply to your phone aren't shown.</p>
+    </div>
+    <figure>
+      <!-- TODO: screenshot (Android setup check: Ready to record) -->
+      <div class="shot-todo" role="img" aria-label="Screenshot to come: the setup check showing Ready to record on Android"><span>Screenshot: <b>Check my setup</b> showing <em>Ready to record</em></span></div>
+      <figcaption>Screenshot coming soon. A clean result is what you want before you train.</figcaption>
+    </figure>
+  </div>
+
+  <h3>The three possible results</h3>
+  <div class="verdicts">
+    <div class="verdict pass"><h3>Ready to record</h3><p>Everything that applies to your setup is working. You're good to train.</p></div>
+    <div class="verdict warn"><h3>Mostly ready</h3><p>Nothing is broken, but something couldn't be confirmed yet. Read the rows marked <strong>?</strong>. Run it again in a few minutes.</p></div>
+    <div class="verdict fail"><h3>Something needs fixing</h3><p>Sessions may not record properly. Each row marked <strong>✕</strong> says what to do. Do that, then tap <strong>Run again</strong>.</p></div>
+  </div>
+
+  <h3>What each row checks</h3>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Row</th><th>What it means</th><th>If it isn't ✓</th></tr></thead>
+      <tbody>
+        <tr><td>Phone can reach the server</td><td>Your phone is online and uploads are getting through.</td><td>Check Wi-Fi or mobile data. If the server was asleep, run it again in a minute.</td></tr>
+        <tr><td>Health Connect is available</td><td>Health Connect is installed and up to date.</td><td>Install or update <strong>Health Connect</strong> from Google Play, then run it again.</td></tr>
+        <tr><td>Health permissions granted</td><td>IP2X may read every type of health data it needs. If not, the row names the ones that are missing.</td><td>Tap the <strong>Allow health access</strong> button under the row. If no question appears, it opens Health Connect: choose <strong>App permissions → IP2X</strong> and turn the missing types on. Or open your phone's <strong>Settings</strong>, search <strong>Health Connect</strong>, then <strong>App permissions → IP2X</strong>.</td></tr>
+        <tr><td>Phone is collecting health data</td><td>Health records are actually arriving on the phone.</td><td>Often a <strong>?</strong> on a fresh install. Your watch's own health app has to be syncing into Health Connect: open it, check it's syncing, then run it again.</td></tr>
+        <tr><td>Watch</td><td>The phone found your watch, with IP2X on it. It names your watch, for example <em>… found — recording ready</em>.</td><td><em>IP2X isn't installed on it</em>: open the <strong>Play Store</strong> on your watch and install IP2X. <em>No watch found</em>: check the watch is on and connected in the <strong>Galaxy Wearable</strong> app.</td></tr>
+        <tr><td>Watch is paired with the app installed</td><td>The phone can reach a watch with IP2X on it.</td><td>Open the <strong>Galaxy Wearable</strong> app, check the watch is connected, and install IP2X on it.</td></tr>
+        <tr><td>Watch answered the phone</td><td>The watch started a short session when the phone asked.</td><td>Open IP2X on the watch and allow what it asks, then run it again.</td></tr>
+        <tr><td>Body sensors granted on the watch</td><td>The watch may read your heart rate and motion. Without it, the watch can't record or watch your heart-rate limit.</td><td>On the watch: <strong>Settings → Apps → IP2X → Permissions → Body sensors</strong> (on some watches this is called heart rate). Then run it again.</td></tr>
+        <tr><td>Motion data reaches the phone</td><td>Wrist motion from the watch made it across to your phone.</td><td>Open IP2X on the watch and tap <strong>Run again</strong> on the phone. Still failing? Keep both devices close and run it once more. As a last resort, restart the watch, and tell us if even that doesn't fix it.</td></tr>
+        <tr><td>Motion data reaches the server</td><td>The motion recorded during the check uploaded from your phone to our server.</td><td>Check the phone's internet connection, then run it again.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ TRAIN ============ -->
+<section id="train">
+  <header>
+    <div class="g-eyebrow">Every session</div>
+    <h2>Train, and count your reps honestly</h2>
+  </header>
+
+  <div class="figure-row">
+    <ol class="g-steps">
+      <li><div><h3>Tap an exercise, or a routine</h3><p>Train is home. It says <em>Nothing is recording. Tap an exercise to begin.</em> Tap one of the seven tiles (Chest, Back, Legs, Biceps, Shoulders, Triceps, Abs), or <strong>Other ›</strong> to search the full list. Your <a href="#routines">routines</a> sit above the tiles.</p></div></li>
+      <li><div><h3>Answer the phone question, then tap Start</h3><p>A short sheet asks <strong>Record your phone's movement too?</strong> Nothing is picked for you, and <strong>Start</strong> stays greyed out until you answer. <a href="#phone">Which answer to pick</a>. Then tap <strong>Start</strong>. The watch starts by itself. You don't need to touch it.</p></div></li>
+      <li><div><h3>Check how you're wearing the watch</h3><p>The exercise screen has a <strong>Watch</strong> card that says how you're wearing it. If it's wrong, tap <strong>Change</strong> and set <strong>Wrist</strong> <span class="seg"><span>Left</span><span>Right</span></span> and <strong>Crown toward</strong> <span class="seg"><span>Hand</span><span>Elbow</span></span>. It remembers your answer, so usually you only check it. <a href="#orientation">How to tell</a>. Tap <strong>Watch demo ▶</strong> to see the exercise.</p></div></li>
+      <li><div><h3>Start, do your set, tap Done</h3><p>The screen says <em>Start when you are in position. Tap Done after your last rep.</em> Tap <strong>Start</strong>, do your set with the watch on, then tap <strong>Done</strong>.</p></div></li>
+      <li><div><h3>Enter your reps, how hard it was, then Real set or Spoof</h3><p>The app asks <strong>How many reps did you manage?</strong> Enter the true number, including 0. Your honest count is what the system learns from. For a weighted exercise you can add <strong>Weight (kg per hand)</strong>; it's optional.</p><p>Then answer <strong>How hard was that set?</strong> (<strong>Easy</strong>, <strong>Hard</strong> or <strong>Couldn't do another</strong>) and <strong>Was this a real set?</strong> Nothing is chosen for you: tap <strong>Real set</strong> or <strong>Spoof</strong>, then <strong>Save set</strong>. Nearly every set is a real set. <a href="#realspoof">When to tap Spoof</a>.</p></div></li>
+      <li><div><h3>End the session, then leave the app open briefly</h3><p>Tap your next exercise, or follow your routine's <strong>Next</strong>. When you've finished, tap <strong>End</strong> on the recording bar, then <strong>End session, save it</strong>. Your data only syncs while the app is open, so keep it open for a few seconds afterwards. You'll see a line like <em>"Recorded 24 minutes of motion and heart rate ✓"</em>. That means your data is saved.</p></div></li>
+    </ol>
+    <figure>
+      <!-- TODO: screenshot (Galaxy Watch idle face: "IP2X — waiting for phone") -->
+      <div class="shot-todo watch" role="img" aria-label="Screenshot to come: the IP2X watch face waiting for the phone"><span>Screenshot: the watch, <b>IP2X — waiting for phone</b></span></div>
+      <figcaption>Screenshot coming soon. With no session running, the watch says it's waiting for your phone.</figcaption>
+    </figure>
+  </div>
+
+  <div class="note">
+    <b>The phone runs the watch.</b>
+    <span>Opened by hand, IP2X on the watch says <em>IP2X — waiting for phone. Start a session in the IP2X app on your phone.</em> There's nothing to tap on the watch: the phone starts and ends every session. While one is running, the watch shows your heart rate and your limit. If you go over your limit it buzzes and shows <strong>EASE OFF</strong>.</span>
+  </div>
+
+  <div class="orient" id="orientation">
+    <div style="display:grid; gap:8px">
+      <div class="g-eyebrow">How you're wearing the watch</div>
+      <h3>Wrist and crown, checked before every session</h3>
+      <p>The same movement looks different to the watch depending on which wrist it's on and which way round it sits. Telling the app lets us line the motion up before we count reps. The app calls the side with the watch's buttons the <strong>crown</strong>.</p>
+    </div>
+    <div class="orient-cases">
+      <div class="orient-case">
+        <svg viewBox="0 0 260 120" role="img" aria-label="Forearm seen from above, watch face up, buttons on the side nearest the hand">
+          <text x="14" y="16" font-family="Figtree, sans-serif" font-size="11" font-weight="600" fill="#454b6b">elbow</text>
+          <text x="246" y="16" text-anchor="end" font-family="Figtree, sans-serif" font-size="11" font-weight="600" fill="#454b6b">hand</text>
+          <path d="M8 46 H200 Q236 40 252 52 L252 74 Q236 86 200 80 H8 Z" fill="#ffd1ea" stroke="#050a30" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="128" cy="63" r="36" fill="#050a30"/>
+          <circle cx="128" cy="63" r="28" fill="#bfe4f9"/>
+          <rect x="162" y="48" width="8" height="10" rx="3" fill="#050a30"/>
+          <rect x="162" y="68" width="8" height="10" rx="3" fill="#050a30"/>
+          <text x="128" y="67" text-anchor="middle" font-family="Figtree, sans-serif" font-size="10" font-weight="700" fill="#050a30">face up</text>
+          <text x="166" y="116" text-anchor="middle" font-family="Figtree, sans-serif" font-size="11" font-weight="700" fill="#050a30">buttons</text>
+          <line x1="166" y1="104" x2="166" y2="80" stroke="#050a30" stroke-width="1.5"/>
+        </svg>
+        <p>Look at your watch with your arm out in front of you. The buttons are on the side <strong>toward your fingers</strong>.</p>
+        <p class="answer">Crown toward: Hand</p>
+      </div>
+      <div class="orient-case">
+        <svg viewBox="0 0 260 120" role="img" aria-label="Forearm seen from above, watch face up, buttons on the side nearest the elbow">
+          <text x="14" y="16" font-family="Figtree, sans-serif" font-size="11" font-weight="600" fill="#454b6b">elbow</text>
+          <text x="246" y="16" text-anchor="end" font-family="Figtree, sans-serif" font-size="11" font-weight="600" fill="#454b6b">hand</text>
+          <path d="M8 46 H200 Q236 40 252 52 L252 74 Q236 86 200 80 H8 Z" fill="#ffd1ea" stroke="#050a30" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="128" cy="63" r="36" fill="#050a30"/>
+          <circle cx="128" cy="63" r="28" fill="#bfe4f9"/>
+          <rect x="86" y="48" width="8" height="10" rx="3" fill="#050a30"/>
+          <rect x="86" y="68" width="8" height="10" rx="3" fill="#050a30"/>
+          <text x="128" y="67" text-anchor="middle" font-family="Figtree, sans-serif" font-size="10" font-weight="700" fill="#050a30">face up</text>
+          <text x="90" y="116" text-anchor="middle" font-family="Figtree, sans-serif" font-size="11" font-weight="700" fill="#050a30">buttons</text>
+          <line x1="90" y1="104" x2="90" y2="80" stroke="#050a30" stroke-width="1.5"/>
+        </svg>
+        <p>The buttons point <strong>back toward your elbow</strong>. Common if you wear the watch "upside down" or on the other wrist.</p>
+        <p class="answer">Crown toward: Elbow</p>
+      </div>
+      <div class="orient-case">
+        <p><strong>Wrist</strong> is simply the arm the watch is on: <strong>Left</strong> or <strong>Right</strong>.</p>
+        <p><strong>Swapped mid-session?</strong> On the exercise screen, tap <strong>Change</strong> on the <strong>Watch</strong> card. The change applies from that exercise on, and next session starts from it.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="rs" id="realspoof">
+    <div style="display:grid; gap:8px">
+      <div class="g-eyebrow">After every set</div>
+      <h3>Real or Spoof: say what actually happened</h3>
+      <p>We're building a system that can tell a genuine set from a faked one. To learn that, it needs examples of both, each labelled truthfully by the person who did it. A spoof isn't a mistake or a cheat. It's data we want, and you're free to do as many as you like.</p>
+    </div>
+    <div class="rs-pair">
+      <div class="rs-card real">
+        <b class="tag">Real set</b>
+        <p>You did the exercise you picked, properly, and the rep count is true. <strong>This is almost every set.</strong></p>
+      </div>
+      <div class="rs-card spoof">
+        <b class="tag">Spoof</b>
+        <p>You deliberately faked it. For example:</p>
+        <ul>
+          <li>moving the watch arm through the motion without the effort or the weight</li>
+          <li>doing a different exercise from the one you picked</li>
+          <li>entering more reps than you did</li>
+        </ul>
+      </div>
+    </div>
+    <p class="small muted">Spoof whenever you like, but always label it Spoof. A faked set saved as a real set teaches the system the wrong thing.</p>
+    <div class="note">
+      <b>Made a mistake?</b>
+      <span>Tapped the wrong button, or entered a rep count that's clearly wrong? Tell us with <strong>Report a problem</strong>, and say roughly when the set was. We'll decide what to do with it. A count that's off by one is fine, no need to tell us.</span>
+    </div>
+  </div>
+
+  <div class="arm-rule">
+    <div style="display:grid; gap:8px">
+      <div class="g-eyebrow">The one rule that matters most</div>
+      <h3>Count only the reps your watch arm did</h3>
+      <p>The watch can only feel the arm it's on. We're teaching the system to count reps from that wrist's motion, so the number you enter has to describe what that wrist did. A rep done by your other arm leaves no trace on the watch. If you count it anyway, the motion and the number no longer match, and the system learns the wrong thing.</p>
+    </div>
+    <div class="arm-cases">
+      <div class="arm-case">
+        <p><strong>Alternating or one arm at a time</strong> (for example alternating bicep curls). You did 8 with each arm.</p>
+        <p class="answer">Enter 8, not 16.</p>
+      </div>
+      <div class="arm-case">
+        <p><strong>Both arms move together</strong> (push-up, squat, sit-up, a two-handed press). The watch arm does every rep.</p>
+        <p class="answer">Enter the reps you did, e.g. 6.</p>
+      </div>
+      <div class="arm-case">
+        <p><strong>A one-arm set with the non-watch arm.</strong> The watch arm stayed still.</p>
+        <p class="answer">Enter 0. Better still, swap the watch over or do that set with your watch arm.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE PHONE QUESTION ============
+     Android phone motion is issue #386 in the app repo. TODO before publishing:
+     confirm #386 is in the Play build testers install (on 6 Dec 2026 it was on a
+     branch, not yet merged), and that it has been proved on the Pixel. -->
+<section id="phone">
+  <header>
+    <div class="g-eyebrow">At the start of every session</div>
+    <h2>The phone question</h2>
+    <p>Every session starts with <strong>Record your phone's movement too?</strong> With the phone in your pocket, IP2X records how it moves, as a second sensor for your legs and hips. Your watch records as usual either way.</p>
+  </header>
+  <p>Nothing is picked for you, because where your phone is can change from one session to the next. Pick the answer that is true for this session:</p>
+  <div class="needs">
+    <div class="need"><h3>Yes, left thigh pocket<br>Yes, right thigh pocket</h3><p>The phone is in a trouser or shorts pocket on that thigh. Screen facing out.</p></div>
+    <div class="need"><h3>Yes, on my waistband</h3><p>The phone is tucked or clipped at your waist: <strong>sideways at the front, screen facing out</strong>.</p></div>
+    <div class="need"><h3>No, not this time</h3><p>The phone is on a bench, in a bag, or in your hand. That's a full answer, and the watch still records.</p></div>
+  </div>
+  <p>The first time you say Yes, the app explains what it records (<strong>Your phone as a second sensor</strong>). Tap <strong>Got it</strong>. On Android there's no permission to allow: your Yes is all it needs. Phone motion is recorded only during a session, and it carries on with the screen locked, so you can put the phone away. While it records, you may see a notification: <em>Recording phone motion for this session</em>. It goes when the session ends.</p>
+  <p class="small muted">You can read the same explanation any time in <strong>You → How IP2X uses your phone</strong>.</p>
+</section>
+
+<!-- ============ THE WEBSITE ============ -->
+<section id="website">
+  <header>
+    <div class="g-eyebrow">On the website</div>
+    <h2>Log in to my.ip2x.co.uk</h2>
+  </header>
+  <p>Look at your sessions, each one's heart-rate curve, and download everything we hold about you. There's no password: the app gives you a code, the way a banking app does.</p>
+  <ol class="g-steps">
+    <li><div><h3>Get a code in the app</h3><p>Go to <strong>You → Log in to the website</strong>. You'll see a 6-digit code. It works once and lasts 2 minutes; tap <strong>Get a new code</strong> if it runs out.</p></div></li>
+    <li><div><h3>Log in on the website</h3><p>Go to <strong>my.ip2x.co.uk</strong> (or tap <strong>Log in</strong> at the top of ip2x.co.uk) and type your name and the code.</p></div></li>
+    <li><div><h3>Sign out when you're done</h3><p>You stay logged in for 8 hours. On a shared computer, open <strong>Account</strong> on the website and log out. Left yourself logged in somewhere? In the app, open <strong>You → Log in to the website</strong> and tap <strong>Sign out of the website everywhere</strong>.</p></div></li>
+  </ol>
+  <p class="small muted">Only type a login code on my.ip2x.co.uk, and only one you just got from your own app. We'll never ask you for one.</p>
+</section>
+
+<!-- ============ ROUTINES ============ -->
+<section id="routines">
+  <header>
+    <div class="g-eyebrow">Plan ahead</div>
+    <h2>Routines: plan a session, then follow it</h2>
+    <p>A routine is the list of exercises you want to do, in order, like <strong>Monday legs: Squats, Lunges, Glute bridge</strong>. It doesn't hold sets, reps or weights; you decide those on the day.</p>
+  </header>
+  <ol class="g-steps">
+    <li><div><h3>Make one on the website</h3><p>Log in to <strong>my.ip2x.co.uk</strong> (<a href="#website">how</a>), tap <strong>Routines</strong>, then <strong>New routine</strong>. Add exercises, name it, and tap <strong>Save routine</strong>.</p></div></li>
+    <li><div><h3>Start it from the app</h3><p>Your routines appear on <strong>Train</strong>, above the exercise tiles. Tap one: the start sheet shows its name and exercises. Answer the phone question and tap <strong>Start</strong>.</p></div></li>
+    <li><div><h3>Follow it</h3><p>After you save each set, a card shows where you are, like <strong>2 of 3 · Monday legs</strong>, with <strong>Next</strong>, <strong>Skip</strong> and <strong>Change exercise</strong>.</p></div></li>
+  </ol>
+  <p class="small muted">Trained without a routine? At the end the app offers <strong>Save this as a routine?</strong> The full walkthrough is the same on every phone: see <a href="../apple/#routines">Routines in the iPhone guide</a>.</p>
+</section>
+
+<!-- ============ RUN IT FROM THE WEBSITE ============ -->
+<section id="live">
+  <header>
+    <div class="g-eyebrow">Phone in your pocket</div>
+    <h2>Run a session from the website</h2>
+    <p>Start the session on the phone, put it away, and enter your sets on <strong>my.ip2x.co.uk</strong> from a laptop, tablet or another phone. The watch and the pocket phone record exactly as usual.</p>
+  </header>
+  <ol class="g-steps">
+    <li><div><h3>Log in on the other device</h3><p>Open <strong>my.ip2x.co.uk</strong>, log in (<a href="#website">how</a>) and tap <strong>Live</strong>.</p></div></li>
+    <li><div><h3>Say Yes when the session starts</h3><p>The start sheet asks <strong>Control this session from a different device?</strong> Tap <strong>Yes, from my.ip2x.co.uk</strong>, then <strong>Start</strong>.</p></div></li>
+    <li><div><h3>Put the phone away</h3><p>The phone goes black and says <strong>Controlled from the web</strong>. It keeps the screen on so it can keep listening to the website. If the battery is low, it asks first: tap <strong>Hand over</strong> or <strong>Keep phone control</strong>.</p></div></li>
+  </ol>
+  <p>To take control back on the phone, <strong>hold the circle for 3 seconds</strong>. Leaving IP2X pauses the website's control; come back and tap <strong>Resume web control</strong> or <strong>Use the phone instead</strong>. More detail: <a href="../apple/#live">Run a session from the website, in the iPhone guide</a>.</p>
+</section>
+
+<!-- ============ UPDATES ============ -->
+<section id="updates">
+  <header>
+    <div class="g-eyebrow">Now and then</div>
+    <h2>Keep IP2X up to date</h2>
+    <p>Nearly every "it's not working" comes back to an old version or a missing permission. Updates come in two sizes.</p>
+  </header>
+  <div class="twoups">
+    <div><b>Small updates · one tap in the app</b>Most fixes go straight into the app. A card on the home screen tells you, and one tap restarts IP2X on the new version.</div>
+    <div><b>Big updates · through Google Play</b>Some changes need a new install. Google Play updates IP2X like any other app, or open IP2X in Play and tap <strong>Update</strong>.</div>
+  </div>
+
+  <h3 class="subh">For a small update: tap the card</h3>
+  <p>The app looks for small updates when you open it and when you come back to it. One of these cards appears at the top of <strong>Train</strong> (never while a session is running). Tap it and the app restarts on the new version:</p>
+  <figure class="appcard-fig">
+    <div class="appcard" role="img" aria-label="The small-update card when the update has downloaded"><b>A small update is ready</b><span>Tap to restart IP2X and use it. It takes a second.</span></div>
+    <div class="appcard" role="img" aria-label="The small-update card when the update has not downloaded yet"><b>A small update is available</b><span>Tap to install it. IP2X restarts in a few seconds.</span></div>
+    <figcaption>The two cards as they appear on Train. You'll see one or the other.</figcaption>
+  </figure>
+  <p><strong>Check you're on it:</strong> open <strong>You</strong>. Under your name it says <strong>code</strong> and a version. It should match the version we told you about.</p>
+
+  <h3 class="subh">For a big update: Google Play</h3>
+  <ol>
+    <li>On the phone, open <strong>Google Play</strong>, find <strong>IP2X</strong> and tap <strong>Update</strong> if it offers one.</li>
+    <li>The watch app updates through the <strong>Play Store</strong> on the watch, the same way.</li>
+    <li>Open IP2X and run <strong>Check my setup</strong> once to confirm the phone and watch still work together.</li>
+  </ol>
+</section>
+
+<!-- ============ ACCOUNT ============ -->
+<section id="account">
+  <header>
+    <div class="g-eyebrow">Your account</div>
+    <h2>Your name, recovery code and data</h2>
+    <p>IP2X has no email and no password. Your name in the app is your account, and your phone keeps a hidden key that proves the name is yours. Your workouts are saved on our server under that name, so they aren't lost if the app is.</p>
+  </header>
+
+  <h3>Your recovery code</h3>
+  <p>The recovery code gets your name back if your phone loses its hidden key. You saved it during setup. To see it again, open <strong>You</strong> and tap <strong>Show recovery code</strong> under your name, then <strong>Save this code</strong> to keep a copy in a password manager, a note, or a screenshot.</p>
+  <p class="small muted">A code is 12 letters and numbers in three groups, like <strong>ABCD-EFGH-JKLM</strong> (an example). Capitals don't matter, and you can type it with or without the dashes. Treat it like a password.</p>
+
+  <h3>If you delete the app or change phone</h3>
+  <div class="needs">
+    <div class="need">
+      <h3>You reinstall IP2X, or move to a new phone</h3>
+      <p>On Android the hidden key doesn't come back with a reinstall. Type your name. The app says <em>That name is already in use</em> and asks for your recovery code. Enter it and tap <strong>Use my recovery code</strong>: your name and history come back. You then get a <strong>new</strong> code to save; the old one stops working.</p>
+    </div>
+    <div class="need">
+      <h3>Lost the code as well</h3>
+      <p>Email <a href="mailto:hello@ip2x.com">hello@ip2x.com</a>. Once we've confirmed it's you, we'll help you get your name back.</p>
+    </div>
+  </div>
+  <div class="note">
+    <b>Before you delete the app, open it once with an internet connection.</b>
+    <span>Anything recorded but not yet uploaded lives only on your phone, and deleting the app deletes it.</span>
+  </div>
+
+  <h3>Deleting your data</h3>
+  <p>You can ask us to delete everything we hold about you at any time. <a href="#website">Log in to my.ip2x.co.uk</a>, open <strong>Account</strong> and tap <strong>Ask us to delete my data</strong>. We'll get in touch to confirm before anything is removed. On <strong>Account</strong> you can also tap <strong>Download my data</strong>. The full details are in <a href="../apple/#account">the iPhone guide</a>; they're the same for every phone.</p>
+  <div class="note">
+    <b>Delete the app from your phone too.</b>
+    <span>If IP2X is still installed, it keeps saving new workouts under your name after we've deleted your data.</span>
+  </div>
+</section>
+
+<!-- ============ HELP ============ -->
+<section id="help">
+  <header>
+    <div class="g-eyebrow">When things go sideways</div>
+    <h2>If something's off</h2>
+  </header>
+  <div class="fixes">
+    <details>
+      <summary>The setup check says "Health permissions granted" needs fixing</summary>
+      <p>Tap <strong>Allow health access</strong> under that row and turn on everything Health Connect lists. If no question appears, the button opens Health Connect: choose <strong>App permissions → IP2X</strong> and turn the missing types on. The check runs again by itself afterwards.</p>
+    </details>
+    <details>
+      <summary>"Phone is collecting health data" stays on ?</summary>
+      <p>The phone collects what your watch's own health app writes into Health Connect. Open that app, check it's syncing to Health Connect, then run <strong>Check my setup</strong> again.</p>
+    </details>
+    <details>
+      <summary>"No watch found — sessions record from the phone only."</summary>
+      <p>Check the watch is on, charged and connected in the <strong>Galaxy Wearable</strong> app, and that IP2X is installed on it from the watch's <strong>Play Store</strong>. Then run <strong>Check my setup</strong> again.</p>
+    </details>
+    <details>
+      <summary>"Watch did not confirm the session"</summary>
+      <p>Usually a watch permission hasn't been allowed yet. Open IP2X on the watch and allow what it asks, then run <strong>Check my setup</strong> with the watch on.</p>
+    </details>
+    <details>
+      <summary>The session summary says no motion was recorded</summary>
+      <p>Open IP2X on the watch, run <strong>Check my setup</strong>, and tell us. If the motion row still fails, restart the watch and run it once more.</p>
+    </details>
+    <details>
+      <summary>I closed the app, or it restarted, in the middle of a session</summary>
+      <p>Open IP2X again. Your saved sets are kept and the session carries on; only the set you were in the middle of is lost. Anything not uploaded yet goes up the next time the app is open and online.</p>
+    </details>
+    <details>
+      <summary>My workout isn't showing up</summary>
+      <p>Data only syncs while the app is open. Open IP2X after your session and leave it open for a few seconds.</p>
+    </details>
+    <details>
+      <summary>I want to change one of my answers</summary>
+      <p>Open <strong>You</strong>, find <strong>Your answers</strong> and tap <strong>Edit</strong>. Change what you need and tap <strong>Save</strong> on the last screen.</p>
+    </details>
+    <details>
+      <summary>The app won't let me change my name</summary>
+      <p>That's deliberate: your name is tied to this phone so your history stays yours. Moving to a new phone? Use your <a href="#account">recovery code</a>. If you need the name itself changed, tell us.</p>
+    </details>
+  </div>
+  <div class="note">
+    <b>Tell us anything, any time.</b>
+    <span>Tap <strong>Report a problem</strong> in <strong>You</strong>. It sends us your note along with the details we need to look into it. You can also email <a href="mailto:hello@ip2x.com">hello@ip2x.com</a>.</span>
+  </div>
+</section>
+
+<a class="to-sections" href="#sections">↑ Sections</a>
+<footer>
+  <span>IP2X tester guide for Android · v1 (draft) · 6 December 2026</span>
+  <span>Screenshots are still to come; the grey boxes mark where they will go. Every button name and on-screen line is taken from the app's own text.</span>
+</footer>
+</div>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <a href="../../" class="brand"><span class="dot"></span><span>IP2X</span></a>
+      <div class="foot-links">
+        <a href="../../#for-you">For You</a>
+        <a href="../../healthcare/">For Health Care Providers</a>
+        <a href="../../insurers/">For Insurers</a>
+        <a href="../../employers/">For Employers</a>
+        <a href="../../about/">About Us</a>
+        <a href="../../faq/">FAQ</a>
+        <a href="../../research/">Research</a>
+        <a href="../../guides/">Guides</a>
+        <a href="../../legal/">Legal</a>
+        <a href="mailto:hello@ip2x.com">hello@ip2x.com</a>
+      </div>
+    </div>
+    <div class="foot-social" aria-label="Social media — coming soon">
+      <span class="social-icon" role="img" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+      <span class="social-icon" role="img" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h2.5V6H14c-2 0-3 1.2-3 3v1.5H9V13h2v6h2.5v-6H16l.5-2.5H13.5V9.2c0-.5.2-.7.7-.7z"/></svg></span>
+      <span class="social-icon" role="img" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 8.2s-.2-1.4-.8-2c-.7-.8-1.6-.8-2-.9C16 5.1 12 5.1 12 5.1s-4 0-6.7.2c-.4 0-1.3.1-2 .9-.6.6-.8 2-.8 2S2.3 9.8 2.3 11.5v1.1c0 1.7.2 3.3.2 3.3s.2 1.4.8 2c.7.8 1.7.8 2.1.9 1.5.1 6.6.2 6.6.2s4 0 6.7-.2c.4 0 1.3-.1 2-.9.6-.6.8-2 .8-2s.2-1.6.2-3.3v-1.1c0-1.7-.2-3.3-.2-3.3zM9.9 14.6V9.8l4.3 2.4-4.3 2.4z"/></svg></span>
+    </div>
+    <div class="foot-meta">&copy; IP2X 2026. It Pays To Exercise. Registered in England, company number 17151019.</div>
+  </div>
+</footer>
+
+<script>
+  // Marks the side-nav link for the section in view. Without JS the nav still works.
+  (function () {
+    if (!('IntersectionObserver' in window)) return;
+    var links = Array.prototype.slice.call(document.querySelectorAll('.g-side a[href^="#"]'));
+    var byId = {};
+    links.forEach(function (a) { var el = document.getElementById(a.getAttribute('href').slice(1)); if (el) byId[el.id] = a; });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        links.forEach(function (l) { l.removeAttribute('aria-current'); });
+        byId[e.target.id].setAttribute('aria-current', 'location');
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    Object.keys(byId).forEach(function (id) { io.observe(document.getElementById(id)); });
+  })();
+</script>
+<script src="../../assets/js/main.js" defer></script>
+</body>
+</html>
