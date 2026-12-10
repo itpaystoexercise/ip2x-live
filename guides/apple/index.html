@@ -77,6 +77,7 @@
     <div class="toc-group"><span>Train</span>
       <a href="#train">Train &amp; count reps</a>
       <a href="#phone">The phone question</a>
+      <a href="#voice">Record by voice</a>
     </div>
     <div class="toc-group"><span>On the website</span>
       <a href="#website">Log in</a>
@@ -92,7 +93,7 @@
 </aside>
 <div class="g-main">
 <header>
-  <p class="small muted guide-version">Guide v19 · 23 November 2026 · for IP2X build 6, update v0.3.57 · new in v19: clearer sections, and every button name checked against the app</p>
+  <p class="small muted guide-version">Guide v20 · 10 December 2026 · for IP2X build 7, v0.3.76 · new in v20: record a session by voice, and the start sheet now has two pages</p>
 </header>
 
 <!-- ============ WHAT YOU NEED ============ -->
@@ -342,7 +343,7 @@
   <div class="figure-row">
     <ol class="g-steps">
       <li><div><h3>Tap an exercise, or a routine</h3><p>Train is home. It says <em>Nothing is recording. Tap an exercise to begin.</em> Tap one of the seven tiles below, or <strong>Other ›</strong> to search the full list. Your <a href="#routines">routines</a> sit above the tiles.</p></div></li>
-      <li><div><h3>Answer the phone question, then tap Start</h3><p>A short sheet asks <strong>Record your phone's movement too?</strong> Nothing is picked for you, and <strong>Start</strong> stays greyed out until you answer. <a href="#phone">Which answer to pick</a>. Then tap <strong>Start</strong>. The watch starts by itself. You don't need to touch it.</p></div></li>
+      <li><div><h3>Answer two short questions, then tap Start</h3><p>A short sheet asks <strong>Record your phone's movement too?</strong> Nothing is picked for you. <a href="#phone">Which answer to pick</a>. Tap <strong>Next ›</strong>. The second page asks <strong>How will you run this session?</strong> Leave it on <strong>Tap on this phone</strong>, or pick <a href="#voice"><strong>By voice</strong></a> or <a href="#live"><strong>From another device</strong></a>. Then tap <strong>Start</strong>. The watch starts by itself. You don't need to touch it.</p></div></li>
       <li><div><h3>Check how you're wearing the watch</h3><p>The exercise screen has a <strong>Watch</strong> card that says how you're wearing it. If it's wrong, tap <strong>Change</strong> and set <strong>Wrist</strong> <span class="seg"><span>Left</span><span>Right</span></span> and <strong>Crown toward</strong> <span class="seg"><span>Hand</span><span>Elbow</span></span>. It remembers your answer, so usually you only check it. <a href="#orientation">How to tell</a>. Tap <strong>Watch demo ▶</strong> to see the exercise.</p></div></li>
       <li><div><h3>Start, do your set, tap Done</h3><p>The screen says <em>Start when you are in position. Tap Done after your last rep.</em> Tap <strong>Start</strong>, do your set with the watch on, then tap <strong>Done</strong>.</p></div></li>
       <li><div><h3>Enter your reps, then Real set or Spoof</h3><p>The app asks <strong>How many reps did you manage?</strong> Enter the true number, including 0. Your honest count is what the system learns from.</p><p>Then it asks <strong>Was this a real set?</strong> Nothing is chosen for you: tap <strong>Real set</strong> or <strong>Spoof</strong>, then <strong>Save set</strong>. Nearly every set is a real set. <a href="#realspoof">When to tap Spoof</a>.</p></div></li>
@@ -532,6 +533,44 @@
   <p class="small muted">If you turned Motion &amp; Fitness off, the sheet says so and offers <strong>Turn it on in You</strong>. You can still answer <strong>No, not this time</strong> and train.</p>
 </section>
 
+<!-- ============ RECORD BY VOICE (#353, app v0.3.76) ============ -->
+<section id="voice">
+  <header>
+    <div class="g-eyebrow">New in build 7 · v0.3.76</div>
+    <h2>Record a session by voice</h2>
+    <p>With your phone in your pocket, IP2X can run the session by talking. It tells you what comes next and asks about each set, and you answer out loud. Your watch records as usual, and every button still works if you'd rather tap.</p>
+  </header>
+
+  <h3>Start a session by voice</h3>
+  <ol class="g-steps">
+    <li><div><h3>Pick <em>By voice</em> on the start sheet</h3><p>Tap an exercise or a routine, answer the phone question and tap <strong>Next ›</strong>. Under <strong>How will you run this session?</strong> tap <strong>By voice</strong>, then <strong>Start</strong>. The app remembers your choice for next time.</p></div></li>
+    <li><div><h3>Allow the microphone and speech recognition</h3><p>The first time, iOS asks for both. Allow them. If you said no before, the app tells you to turn the microphone on for IP2X in Settings.</p></div></li>
+    <li><div><h3>Wait for the chime, then answer</h3><p>The app speaks, then plays a short chime. The chime means it is listening. If you answer before it has finished speaking, it may not hear you: say it again after the chime.</p></div></li>
+  </ol>
+
+  <h3>What it asks, and what to say</h3>
+  <div class="needs two">
+    <div class="need"><h3>“Real session, or spoof session, today?”</h3><p>Say <strong>real</strong> or <strong>spoof</strong>. Nearly every session is real. <a href="#realspoof">What spoof means</a>.</p></div>
+    <div class="need"><h3>“Bicep curls. Say go when you're ready.”</h3><p>Get in position and say <strong>go</strong>. A tone starts the set. Say <strong>skip</strong> to pass on that exercise, or name a different one.</p></div>
+    <div class="need"><h3>“Say done after your last rep.”</h3><p>Do your set, then say <strong>done</strong>.</p></div>
+    <div class="need"><h3>“How many, and how did it feel?”</h3><p>Say your true rep count and <strong>easy</strong>, <strong>hard</strong> or <strong>failure</strong>, like <em>“twelve, hard”</em>.</p></div>
+    <div class="need"><h3>“What weight?”</h3><p>Asked only for exercises that use weights. Say the weight per hand, like <em>“five kilos”</em>, or <strong>no</strong> if you used none.</p></div>
+    <div class="need"><h3>“12 bicep curls, hard, 5 kilos. Save it?”</h3><p>Say <strong>yes</strong> to save. Say <strong>no</strong> if it heard you wrong, then say what it should be. Nothing is saved until you say yes.</p></div>
+    <div class="need"><h3>“Anything else?”</h3><p>Say <strong>same again</strong> for another set, name another exercise, or say <strong>finish</strong> to end the session.</p></div>
+    <div class="need"><h3>In a routine: “Same again, or the next one?”</h3><p>Say <strong>same again</strong> or <strong>next</strong>. The app names each exercise and where you are, like <em>“Lunges, two of three”</em>. Say <strong>skip</strong> to pass on one.</p></div>
+  </div>
+
+  <h3>On the screen</h3>
+  <p>A button on the session screen shows what the app is doing, like <em>Speaking…</em>, <em>Listening · say go, or skip</em> or <em>Set running · say done</em>. Under it is <strong>Tap to stop voice</strong>: tap the button and carry on with the usual buttons. On the exercise screen the buttons read <strong>Say go</strong> and <strong>Say done</strong>, and tapping them still works.</p>
+
+  <div class="needs">
+    <div class="need"><h3>It needs an internet connection</h3><p>The app works out what you said on our server. With a weak signal it says so and you carry on with the buttons.</p></div>
+    <div class="need"><h3>If it says “Sorry, say that again?”</h3><p>It didn't catch you. Wait for the chime and repeat it, a little slower.</p></div>
+    <div class="need"><h3>A set it couldn't finish</h3><p>If a set wasn't saved by voice, it stays on the session screen with <strong>Confirm</strong> and <strong>Discard</strong>. Check the numbers and tap one.</p></div>
+  </div>
+  <p class="small muted">Voice is new. If it mishears an exercise name or a number, tell us what you said and what it heard.</p>
+</section>
+
 <!-- ============ THE WEBSITE (#292, #308) ============ -->
 <section id="website">
   <header>
@@ -565,7 +604,7 @@
   <p class="small muted">To change a routine, tap it on the Routines page. To delete one, open it, tap <strong>Delete</strong>, then <strong>Tap again to delete</strong>. When you have 50, <strong>New routine</strong> is greyed out until you delete one.</p>
 
   <h3>Start it from the app</h3>
-  <p>Your routines appear on <strong>Train</strong>, above the exercise tiles, the one you used most recently first. Tap one: the start sheet shows its name and exercises. Answer the phone question and tap <strong>Start</strong>. A routine you make or change on the website shows up the next time you open Train with an internet connection. With no routines yet, Train says <em>Plan routines at my.ip2x.co.uk, or save one after a session.</em></p>
+  <p>Your routines appear on <strong>Train</strong>, above the exercise tiles, the one you used most recently first. Tap one: the start sheet shows its name and exercises. Answer the phone question, tap <strong>Next ›</strong>, choose how to run the session, and tap <strong>Start</strong>. A routine you make or change on the website shows up the next time you open Train with an internet connection. With no routines yet, Train says <em>Plan routines at my.ip2x.co.uk, or save one after a session.</em></p>
 
   <h3>During the session</h3>
   <p>After you save each set, a card shows where you are, like <strong>2 of 3 · Monday legs</strong>, and what comes next.</p>
@@ -597,7 +636,7 @@
   <h3>Hand over to the website</h3>
   <ol class="g-steps">
     <li><div><h3>Log in on the other device</h3><p>Open <strong>my.ip2x.co.uk</strong> on the laptop or tablet and log in (<a href="#website">how</a>). Tap <strong>Live</strong> at the top.</p></div></li>
-    <li><div><h3>Say Yes when the session starts</h3><p>On the phone, the start sheet asks <strong>Control this session from a different device?</strong> Tap <strong>Yes, from my.ip2x.co.uk</strong>, then <strong>Start</strong>. Already in a session? Tap <strong>Control from the web</strong> on the session screen.</p></div></li>
+    <li><div><h3>Pick it when the session starts</h3><p>On the phone, the second page of the start sheet asks <strong>How will you run this session?</strong> Tap <strong>From another device</strong>, then <strong>Start</strong>. Already in a session? Tap <strong>Control from the web</strong> on the session screen.</p></div></li>
     <li><div><h3>Put the phone away</h3><p>The phone goes black and says <strong>Controlled from the web</strong>. It keeps the screen on so it can keep listening to the website. Pocket it as you would for <a href="#phone">phone motion</a>: screen facing out, top pointing up. If the battery is at 30% or less and not charging, the phone first asks, for example, <em>Battery at 25%. Keeping the screen on uses more. Hand over anyway?</em> On the website, a line suggests taking back control if the battery drops to 15%.</p></div></li>
   </ol>
 
@@ -750,7 +789,7 @@
 
 <a class="to-sections" href="#sections">↑ Sections</a>
 <footer>
-  <span>IP2X tester guide · v19 · updated 23 November 2026</span>
+  <span>IP2X tester guide · v20 · updated 10 December 2026</span>
   <span>Phone and watch drawings are illustrations made from the app's own on-screen text. Exercise images are stills from our own illustrated demo clips.</span>
 </footer>
 </div>
